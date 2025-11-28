@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="2edad84b-1009-4f42-8f6c-aff4b2d9990f" name="192.168.88.138">
+        <fileTransfer rootFolder="/home/bitrix/www" accessType="SFTP" host="192.168.0.52" port="22" sshConfigId="7d435ad0-062d-45f5-b66f-128d0ab250fb" sshConfig="bitrix@192.168.0.52:22 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" keepAliveTimeout="0" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
